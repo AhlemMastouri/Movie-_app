@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "645720311122",
+    "project_id": "flutter-movie-2025-6c30c",
+    "storage_bucket": "flutter-movie-2025-6c30c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:645720311122:android:aa29d062478af1c12e668b",
+        "android_client_info": {
+          "package_name": "com.example.movieapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "645720311122-clql56jai8o021i02c813pojk61ru48t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEi9lSca431FnvQFOz7S8qHXz-rv-LXiw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "645720311122-clql56jai8o021i02c813pojk61ru48t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "645720311122-2rf7p6ctj03s379vos1je7717hv4v92q.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.movieapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
